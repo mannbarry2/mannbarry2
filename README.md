@@ -30,13 +30,9 @@ A Python tool for generating and maintaining data dictionary documentation from 
 
 Automated entity-relationship diagrams for AEP schemas and identity maps, generated with Mermaid following Eric Nee's methodology. Turns schema relationships into a picture you can put in front of a stakeholder.
 
-### [Undertone GTM (safe build)](https://github.com/mannbarry2/new-undertone-gtm)
-
-A Google Tag Manager version of the Undertone tag with the `document.write()` removed — the same functionality without the render-blocking behaviour that breaks pages.
-
 ## Writing
 
-📖 **[barrymann.com](https://barrymann.com)** — notes, tools, and write-ups on Adobe Experience Platform
+📖 **[barrymann.com](https://barrymann.com)** — notes, CV/Resume, blogs I follow, details of the Martech Whatsapp groups.
 
 🔗 **[Lexicon AEP on LinkedIn](https://www.linkedin.com/in/barrymann/)** — new entries twice a week
 
